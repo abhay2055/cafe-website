@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Revival Coffee</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon">☕</span>
+        <span class="logo-text">Revival Coffee</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tagline">Artisan · Craft · Community</p>
+      <h1 class="hero-title">Revival Coffee</h1>
+      <p class="hero-subtitle">Where every cup tells a story. Exceptional coffee, thoughtfully sourced, expertly crafted.</p>
+      <div class="hero-buttons">
+        <a href="#menu" class="btn btn-primary">Explore Our Menu</a>
+        <a href="#about" class="btn btn-secondary">Our Story</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <a href="#about" aria-label="Scroll down">
+        <span class="scroll-arrow"></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image">
+          <div class="about-img-frame">
+            <div class="about-img-placeholder">
+              <span class="img-icon">☕</span>
+            </div>
+          </div>
+          <div class="about-badge">
+            <span class="badge-number">2018</span>
+            <span class="badge-text">Est.</span>
+          </div>
+        </div>
+        <div class="about-content">
+          <span class="section-label">Our Story</span>
+          <h2 class="section-title">More Than Just Coffee</h2>
+          <p class="about-text">
+            Revival Coffee was born from a simple belief — that a great cup of coffee has the power to spark conversations, ignite ideas, and bring people together. Founded in 2018, we set out to create a space that feels like home.
+          </p>
+          <p class="about-text">
+            We partner with small-batch farmers across Ethiopia, Colombia, and Guatemala, ensuring every bean is ethically sourced and sustainably grown. Our roasters craft each blend with precision and passion, delivering a flavor you'll keep coming back to.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-number">12+</span>
+              <span class="stat-label">Bean Origins</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">50k+</span>
+              <span class="stat-label">Happy Customers</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">3</span>
+              <span class="stat-label">Locations</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Strip -->
+  <section class="features">
+    <div class="container">
+      <div class="features-grid">
+        <div class="feature-card">
+          <span class="feature-icon">🌱</span>
+          <h3>Ethically Sourced</h3>
+          <p>Direct trade partnerships with farmers who share our values.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🔥</span>
+          <h3>Fresh Roasted</h3>
+          <p>Roasted in small batches every week for peak freshness.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🏆</span>
+          <h3>Award Winning</h3>
+          <p>Recognized by the Specialty Coffee Association for excellence.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🤝</span>
+          <h3>Community First</h3>
+          <p>A gathering place for creatives, dreamers, and neighbors.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">What We Serve</span>
+        <h2 class="section-title">Our Menu</h2>
+        <p class="section-subtitle">From classic espresso to seasonal specials, there's something for every palate.</p>
+      </div>
+
+      <div class="menu-tabs">
+        <button class="menu-tab active" data-category="coffee">Coffee</button>
+        <button class="menu-tab" data-category="cold">Cold Drinks</button>
+        <button class="menu-tab" data-category="food">Food</button>
+        <button class="menu-tab" data-category="specialty">Specialty</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <!-- Coffee items -->
+        <div class="menu-card" data-category="coffee">
+          <div class="menu-card-icon">☕</div>
+          <div class="menu-card-content">
+            <div class="menu-card-header">
+              <h3>Espresso</h3>
+              <span class="menu-price">$3.50</span>
+            </div>
+            <p>A single or double shot of our signature blend — bold, smooth, and perfectly balanced.</p>
+          </div>
+        </div>
+        <div class="menu-card" data-category="coffee">
+          <div class="menu-card-icon">🥛</div>
+          <div class="menu-card-content">
+            <div class="menu-card-header">
+              <h3>Flat White</h3>
+              <span class="menu-price">$4.75</span>
+            </div>
+            <p>Velvety microfoam over a double ristretto — rich coffee flavor with silky texture.</p>
+          </div>
+        </div>
+        <div class="menu-card" data-category="coffee">
+          <div class="menu-card-icon">☕</div>
+          <div class="menu-card-content">
+            <div class="menu-card-header">
+              <h3>Cappuccino</h3>
+              <span class="menu-price">$4.50</span>
+            </div>
+            <p>Classic Italian-style espresso with equal parts steamed and frothed milk.</p>
+          </div>
+        </div>
+        <div class="menu-card" data-category="coffee">
+          <div class="menu-card-icon">🫖</div>
+          <div class="menu-card-content">
+            <div class="menu-card-header">
+              <h3>Pour Over</h3>
+              <span class="menu-price">$5.25</span>
+            </div>
+            <p>Hand-crafted single origin pour over — bright, clean, and full of character.</p>
+          </div>
+        </div>
+        <div class="menu-card" data-category="coffee">
+          <div class="menu-card-icon">☕</div>
+          <div class="menu-card-content">
+            <div class="menu-card-header">
+              <h3>Americano</h3>
+              <span class="menu-price">$3.75</span>
+            </div>
+            <p>Espresso diluted with hot water — smooth and approachable with deep coffee notes.</p>
+          </div>
+        </div>
+        <div class="menu-card" data-category="coffee">
+          <div class="menu-card-icon">🥛</div>
+          <div class="menu-card-content">
+            <div class="menu-card-header">
+              <h3>Latte</h3>
+              <span class="menu-price">$5.00</span>
+            </div>
+            <p>Espresso with steamed milk and a light layer of foam. Customize with your choice of milk.</p>
+          </div>
+        </div>
+
+        <!-- Cold items -->
+        <div class="menu-card" data-category="cold" style="display:none">
+          <div class="menu-card-icon">🧊</div>
+          <div class="menu-card-content">
+            <div class="menu-card-header">
+              <h3>Cold Brew</h3>
+              <span class="menu-price">$5.50</span>
+            </div>
+            <p>Steeped for 20 hours in cold water — ultra-smooth with naturally sweet notes.</p>
+          </div>
+        </div>
+        <div class="menu-card" data-category="cold" style="display:none">
+          <div class="menu-card-icon">🧋</div>
+          <div class="menu-card-content">
+            <div class="menu-card-header">
+              <h3>Iced Latte</h3>
+              <span class="menu-price">$5.25</span>
+            </div>
+            <p>Double espresso over ice with cold milk. Refreshingly smooth on warm days.</p>
+          </div>
+        </div>
+        <div class="menu-card" data-category="cold" style="display:none">
+          <div class="menu-card-icon">🍵</div>
+          <div class="menu-card-content">
+            <div class="menu-card-header">
+              <h3>Iced Matcha Latte</h3>
+              <span class="menu-price">$5.75</span>
+            </div>
+            <p>Ceremonial grade matcha whisked with oat milk over ice. Earthy and refreshing.</p>
+          </div>
+        </div>
+        <div class="menu-card" data-category="cold" style="display:none">
+          <div class="menu-card-icon">🧃</div>
+          <div class="menu-card-content">
+            <div class="menu-card-header">
+              <h3>Sparkling Lemonade</h3>
+              <span class="menu-price">$4.00</span>
+            </div>
+            <p>House-made lemonade topped with sparkling water. Fresh, fizzy, and bright.</p>
+          </div>
+        </div>
+
+        <!-- Food items -->
+        <div class="menu-card" data-category="food" style="display:none">
+          <div class="menu-card-icon">🥐</div>
+          <div class="menu-card-content">
+            <div class="menu-card-header">
+              <h3>Butter Croissant</h3>
+              <span class="menu-price">$3.50</span>
+            </div>
+            <p>Flaky, buttery layers baked fresh each morning from local bakery partners.</p>
+          </div>
+        </div>
+        <div class="menu-card" data-category="food" style="display:none">
+          <div class="menu-card-icon">🫙</div>
+          <div class="menu-card-content">
+            <div class="menu-card-header">
+              <h3>Overnight Oats</h3>
+              <span class="menu-price">$6.50</span>
+            </div>
+            <p>Rolled oats with seasonal fruit, honey, and toasted seeds. A nourishing start.</p>
+          </div>
+        </div>
+        <div class="menu-card" data-category="food" style="display:none">
+          <div class="menu-card-icon">🥪</div>
+          <div class="menu-card-content">
+            <div class="menu-card-header">
+              <h3>Avocado Toast</h3>
+              <span class="menu-price">$9.00</span>
+            </div>
+            <p>Sourdough with smashed avocado, poached egg, chili flakes, and microgreens.</p>
+          </div>
+        </div>
+        <div class="menu-card" data-category="food" style="display:none">
+          <div class="menu-card-icon">🍰</div>
+          <div class="menu-card-content">
+            <div class="menu-card-header">
+              <h3>Banana Bread</h3>
+              <span class="menu-price">$4.50</span>
+            </div>
+            <p>Moist, naturally sweetened banana bread with walnut and dark chocolate.</p>
+          </div>
+        </div>
+
+        <!-- Specialty items -->
+        <div class="menu-card" data-category="specialty" style="display:none">
+          <div class="menu-card-icon">🌸</div>
+          <div class="menu-card-content">
+            <div class="menu-card-header">
+              <h3>Rose Latte</h3>
+              <span class="menu-price">$6.25</span>
+            </div>
+            <p>Espresso with rosewater, steamed oat milk, and dried rose petals. Elegant and aromatic.</p>
+          </div>
+        </div>
+        <div class="menu-card" data-category="specialty" style="display:none">
+          <div class="menu-card-icon">🍂</div>
+          <div class="menu-card-content">
+            <div class="menu-card-header">
+              <h3>Maple Cinnamon Latte</h3>
+              <span class="menu-price">$6.00</span>
+            </div>
+            <p>Warm spices of cinnamon and maple syrup with espresso and steamed milk.</p>
+          </div>
+        </div>
+        <div class="menu-card" data-category="specialty" style="display:none">
+          <div class="menu-card-icon">🍫</div>
+          <div class="menu-card-content">
+            <div class="menu-card-header">
+              <h3>Mocha Revival</h3>
+              <span class="menu-price">$6.50</span>
+            </div>
+            <p>Our signature drink — espresso, single-origin cacao, and steamed milk with dark chocolate.</p>
+          </div>
+        </div>
+        <div class="menu-card" data-category="specialty" style="display:none">
+          <div class="menu-card-icon">🧄</div>
+          <div class="menu-card-content">
+            <div class="menu-card-header">
+              <h3>Turmeric Latte</h3>
+              <span class="menu-price">$5.75</span>
+            </div>
+            <p>Golden milk blend with turmeric, ginger, cinnamon, and your choice of milk.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Our Space</span>
+        <h2 class="section-title">A Place to Belong</h2>
+        <p class="section-subtitle">Warm, welcoming, and full of character — Revival Coffee is your home away from home.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-item--large">
+          <div class="gallery-placeholder">
+            <span>☕</span>
+            <p>Latte Art</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-placeholder">
+            <span>🌿</span>
+            <p>Interior</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-placeholder">
+            <span>🫘</span>
+            <p>Fresh Beans</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-placeholder">
+            <span>🥐</span>
+            <p>Pastries</p>
+          </div>
+        </div>
+        <div class="gallery-item gallery-item--wide">
+          <div class="gallery-placeholder">
+            <span>🤝</span>
+            <p>Community Events</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">What People Say</span>
+        <h2 class="section-title">Loved by the Community</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Revival Coffee is the best coffee shop I've been to. The pour over is incredible and the staff always remember my name. It's my second home."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">S</div>
+            <div>
+              <span class="author-name">Sarah M.</span>
+              <span class="author-location">Brooklyn, NY</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card testimonial-card--featured">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"The Mocha Revival is unlike anything I've ever tasted. You can tell they put real care into every drink. This place has genuinely revived my love for coffee."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">J</div>
+            <div>
+              <span class="author-name">James K.</span>
+              <span class="author-location">Manhattan, NY</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"The ambiance is perfect for working or just relaxing. Excellent coffee, friendly team, and they always have something new on the specialty menu."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">A</div>
+            <div>
+              <span class="author-name">Aisha T.</span>
+              <span class="author-location">Queens, NY</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Find Us</span>
+        <h2 class="section-title">Visit Revival Coffee</h2>
+        <p class="section-subtitle">We'd love to see you. Stop by and experience Revival Coffee for yourself.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <span class="contact-icon">📍</span>
+            <div>
+              <h4>Address</h4>
+              <p>142 Maple Street, Brooklyn<br />New York, NY 11201</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">🕐</span>
+            <div>
+              <h4>Hours</h4>
+              <p>Mon – Fri: 7:00 AM – 8:00 PM<br />Sat – Sun: 8:00 AM – 9:00 PM</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📞</span>
+            <div>
+              <h4>Phone</h4>
+              <p>(718) 555-0192</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">✉️</span>
+            <div>
+              <h4>Email</h4>
+              <p>hello@revivalcoffee.com</p>
+            </div>
+          </div>
+          <div class="contact-social">
+            <a href="#" class="social-link" aria-label="Instagram">📷 Instagram</a>
+            <a href="#" class="social-link" aria-label="Facebook">👍 Facebook</a>
+            <a href="#" class="social-link" aria-label="Twitter">🐦 Twitter</a>
+          </div>
+        </div>
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contactForm" novalidate>
+            <h3>Send Us a Message</h3>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Jane Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us anything — event bookings, wholesale enquiries, or just to say hello!" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <p class="form-success" id="formSuccess">Thanks! We'll be in touch soon ☕</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo">
+            <span class="logo-icon">☕</span>
+            <span class="logo-text">Revival Coffee</span>
+          </a>
+          <p>Artisan coffee, ethically sourced. Serving Brooklyn since 2018.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Menu</h4>
+          <ul>
+            <li><a href="#menu">Coffee</a></li>
+            <li><a href="#menu">Cold Drinks</a></li>
+            <li><a href="#menu">Food</a></li>
+            <li><a href="#menu">Specialty</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">Newsletter</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Revival Coffee. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
